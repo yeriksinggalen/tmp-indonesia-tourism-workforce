@@ -1,0 +1,273 @@
+year,geography,tourism_total
+2018,Aceh,235333
+2018,Bali,615089
+2018,Banten,905147
+2018,Bengkulu,99090
+2018,DI Yogyakarta,400541
+2018,DKI Jakarta,1343272
+2018,Gorontalo,89577
+2018,Jambi,187161
+2018,Jawa Barat,4115450
+2018,Jawa Tengah,2493541
+2018,Jawa Timur,2911258
+2018,Kalimantan Barat,269694
+2018,Kalimantan Selatan,318414
+2018,Kalimantan Tengah,163920
+2018,Kalimantan Timur,262435
+2018,Kalimantan Utara,43206
+2018,Kep. Bangka Belitung,84975
+2018,Kep. Riau,166845
+2018,Lampung,536535
+2018,Maluku,104117
+2018,Maluku Utara,61923
+2018,Nusa Tenggara Barat,316816
+2018,Nusa Tenggara Timur,190117
+2018,Papua,123133
+2018,Papua Barat,53348
+2018,Riau,393250
+2018,Sulawesi Barat,58389
+2018,Sulawesi Selatan,526162
+2018,Sulawesi Tengah,152613
+2018,Sulawesi Tenggara,166351
+2018,Sulawesi Utara,194025
+2018,Sumatera Barat,378073
+2018,Sumatera Selatan,491310
+2018,Sumatera Utara,1006444
+2019,Aceh,250189
+2019,Bali,615695
+2019,Banten,1028254
+2019,Bengkulu,105850
+2019,DI Yogyakarta,414689
+2019,DKI Jakarta,1467779
+2019,Gorontalo,103523
+2019,Jambi,197892
+2019,Jawa Barat,4585478
+2019,Jawa Tengah,2513609
+2019,Jawa Timur,2980689
+2019,Kalimantan Barat,296789
+2019,Kalimantan Selatan,332487
+2019,Kalimantan Tengah,158260
+2019,Kalimantan Timur,308062
+2019,Kalimantan Utara,48165
+2019,Kep. Bangka Belitung,86708
+2019,Kep. Riau,195349
+2019,Lampung,545316
+2019,Maluku,107159
+2019,Maluku Utara,70275
+2019,Nusa Tenggara Barat,349813
+2019,Nusa Tenggara Timur,226049
+2019,Papua,125313
+2019,Papua Barat,60399
+2019,Riau,433762
+2019,Sulawesi Barat,66689
+2019,Sulawesi Selatan,553159
+2019,Sulawesi Tengah,158892
+2019,Sulawesi Tenggara,185221
+2019,Sulawesi Utara,194346
+2019,Sumatera Barat,386079
+2019,Sumatera Selatan,546299
+2019,Sumatera Utara,1062386
+2020,Aceh,263796
+2020,Bali,478638
+2020,Banten,1110507
+2020,Bengkulu,114319
+2020,DI Yogyakarta,354897
+2020,DKI Jakarta,1429208
+2020,Gorontalo,100825
+2020,Jambi,201332
+2020,Jawa Barat,4355755
+2020,Jawa Tengah,2577493
+2020,Jawa Timur,3046344
+2020,Kalimantan Barat,291748
+2020,Kalimantan Selatan,304827
+2020,Kalimantan Tengah,150001
+2020,Kalimantan Timur,302372
+2020,Kalimantan Utara,47139
+2020,Kep. Bangka Belitung,90674
+2020,Kep. Riau,189707
+2020,Lampung,515970
+2020,Maluku,118922
+2020,Maluku Utara,67095
+2020,Nusa Tenggara Barat,390637
+2020,Nusa Tenggara Timur,233905
+2020,Papua,122089
+2020,Papua Barat,69280
+2020,Riau,435351
+2020,Sulawesi Barat,60280
+2020,Sulawesi Selatan,514645
+2020,Sulawesi Tengah,167040
+2020,Sulawesi Tenggara,171072
+2020,Sulawesi Utara,183900
+2020,Sumatera Barat,407282
+2020,Sumatera Selatan,550812
+2020,Sumatera Utara,1016434
+2021,Aceh,282834
+2021,Bali,465053
+2021,Banten,1133570
+2021,Bengkulu,110012
+2021,DI Yogyakarta,387213
+2021,DKI Jakarta,1376831
+2021,Gorontalo,110641
+2021,Jambi,213114
+2021,Jawa Barat,4611764
+2021,Jawa Tengah,2674029
+2021,Jawa Timur,3127571
+2021,Kalimantan Barat,309496
+2021,Kalimantan Selatan,314585
+2021,Kalimantan Tengah,158872
+2021,Kalimantan Timur,311938
+2021,Kalimantan Utara,46690
+2021,Kep. Bangka Belitung,93015
+2021,Kep. Riau,203858
+2021,Lampung,546111
+2021,Maluku,125903
+2021,Maluku Utara,73753
+2021,Nusa Tenggara Barat,422498
+2021,Nusa Tenggara Timur,243436
+2021,Papua,130429
+2021,Papua Barat,67609
+2021,Riau,449688
+2021,Sulawesi Barat,64301
+2021,Sulawesi Selatan,565233
+2021,Sulawesi Tengah,177681
+2021,Sulawesi Tenggara,193546
+2021,Sulawesi Utara,200140
+2021,Sumatera Barat,415896
+2021,Sumatera Selatan,564246
+2021,Sumatera Utara,1083979
+2022,Aceh,253327
+2022,Bali,622432
+2022,Banten,1230545
+2022,Bengkulu,108221
+2022,DI Yogyakarta,439029
+2022,DKI Jakarta,1479227
+2022,Gorontalo,109939
+2022,Jambi,209511
+2022,Jawa Barat,4978804
+2022,Jawa Tengah,2925715
+2022,Jawa Timur,3493968
+2022,Kalimantan Barat,330017
+2022,Kalimantan Selatan,319723
+2022,Kalimantan Tengah,161095
+2022,Kalimantan Timur,325980
+2022,Kalimantan Utara,54899
+2022,Kep. Bangka Belitung,98106
+2022,Kep. Riau,236159
+2022,Lampung,620766
+2022,Maluku,115963
+2022,Maluku Utara,73603
+2022,Nusa Tenggara Barat,428952
+2022,Nusa Tenggara Timur,251887
+2022,Papua,146291
+2022,Papua Barat,68376
+2022,Riau,429545
+2022,Sulawesi Barat,73405
+2022,Sulawesi Selatan,570282
+2022,Sulawesi Tengah,194953
+2022,Sulawesi Tenggara,209447
+2022,Sulawesi Utara,208674
+2022,Sumatera Barat,463786
+2022,Sumatera Selatan,542819
+2022,Sumatera Utara,1118911
+2023,Aceh,268175
+2023,Bali,706935
+2023,Banten,1142907
+2023,Bengkulu,130343
+2023,DI Yogyakarta,471212
+2023,DKI Jakarta,1537312
+2023,Gorontalo,122818
+2023,Jambi,228228
+2023,Jawa Barat,5200519
+2023,Jawa Tengah,3214769
+2023,Jawa Timur,3677429
+2023,Kalimantan Barat,378666
+2023,Kalimantan Selatan,338131
+2023,Kalimantan Tengah,185034
+2023,Kalimantan Timur,343591
+2023,Kalimantan Utara,63573
+2023,Kep. Bangka Belitung,99184
+2023,Kep. Riau,198295
+2023,Lampung,672394
+2023,Maluku,154713
+2023,Maluku Utara,68326
+2023,Nusa Tenggara Barat,430437
+2023,Nusa Tenggara Timur,299160
+2023,Papua,237451
+2023,Papua Barat,80438
+2023,Riau,441201
+2023,Sulawesi Barat,78646
+2023,Sulawesi Selatan,639395
+2023,Sulawesi Tengah,193408
+2023,Sulawesi Tenggara,194561
+2023,Sulawesi Utara,243196
+2023,Sumatera Barat,493481
+2023,Sumatera Selatan,625806
+2023,Sumatera Utara,1248769
+2024,Aceh,294230
+2024,Bali,718049
+2024,Banten,1154219
+2024,Bengkulu,128588
+2024,DI Yogyakarta,455412
+2024,DKI Jakarta,1521611
+2024,Gorontalo,127605
+2024,Jambi,242331
+2024,Jawa Barat,5433324
+2024,Jawa Tengah,3286628
+2024,Jawa Timur,3681720
+2024,Kalimantan Barat,395627
+2024,Kalimantan Selatan,362357
+2024,Kalimantan Tengah,193766
+2024,Kalimantan Timur,359143
+2024,Kalimantan Utara,63959
+2024,Kep. Bangka Belitung,112835
+2024,Kep. Riau,216616
+2024,Lampung,687017
+2024,Maluku,156147
+2024,Maluku Utara,79715
+2024,Nusa Tenggara Barat,438536
+2024,Nusa Tenggara Timur,299715
+2024,Papua,252766
+2024,Papua Barat,80262
+2024,Riau,479610
+2024,Sulawesi Barat,92981
+2024,Sulawesi Selatan,686580
+2024,Sulawesi Tengah,208628
+2024,Sulawesi Tenggara,208334
+2024,Sulawesi Utara,246049
+2024,Sumatera Barat,483692
+2024,Sumatera Selatan,607337
+2024,Sumatera Utara,1255407
+2025,Aceh,311335
+2025,Bali,800668
+2025,Banten,1160053
+2025,Bengkulu,133293
+2025,DI Yogyakarta,436193
+2025,DKI Jakarta,1697634
+2025,Gorontalo,118862
+2025,Jambi,239215
+2025,Jawa Barat,5196878
+2025,Jawa Tengah,3428937
+2025,Jawa Timur,3988266
+2025,Kalimantan Barat,432200
+2025,Kalimantan Selatan,364535
+2025,Kalimantan Tengah,194959
+2025,Kalimantan Timur,369315
+2025,Kalimantan Utara,62972
+2025,Kep. Bangka Belitung,112201
+2025,Kep. Riau,231314
+2025,Lampung,771082
+2025,Maluku,158308
+2025,Maluku Utara,91253
+2025,Nusa Tenggara Barat,464395
+2025,Nusa Tenggara Timur,342391
+2025,Papua,191311
+2025,Papua Barat,93793
+2025,Riau,530160
+2025,Sulawesi Barat,87947
+2025,Sulawesi Selatan,732033
+2025,Sulawesi Tengah,223949
+2025,Sulawesi Tenggara,212990
+2025,Sulawesi Utara,265506
+2025,Sumatera Barat,527675
+2025,Sumatera Selatan,600590
+2025,Sumatera Utara,1338260

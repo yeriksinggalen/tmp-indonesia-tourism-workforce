@@ -1,0 +1,292 @@
+[
+  {
+    "file": "data/analysis/annual-cohorts.csv",
+    "rows": 16,
+    "columns": [
+      "year",
+      "tourism_total",
+      "cohort",
+      "index_2019_100",
+      "change_from_2019_pct",
+      "change_from_previous_year_pct"
+    ],
+    "sha256": "176bff3d2d40ecf3c919b1d28006c40fdcc92b239a799d53ca0ac8c66539a60f",
+    "bytes": 976
+  },
+  {
+    "file": "data/analysis/cohort-aggregate.csv",
+    "rows": 12,
+    "columns": [
+      "year",
+      "general_all",
+      "general_male",
+      "general_female",
+      "tourism_all",
+      "tourism_male",
+      "tourism_female",
+      "tourism_female_share",
+      "general_female_share",
+      "female_composition_gap_pp",
+      "tourism_employment_share",
+      "female_share_of_all_female_employment",
+      "male_share_of_all_male_employment",
+      "sex_specific_tourism_share_gap_pp",
+      "geography"
+    ],
+    "sha256": "f03f6c1ef9e655b6e1fb44c7e06b94767f432c8c19dbc2337ad29a9e3cb88e63",
+    "bytes": 2174
+  },
+  {
+    "file": "data/analysis/cohort-decomposition.csv",
+    "rows": 2,
+    "columns": [
+      "geography",
+      "cohort",
+      "baseline",
+      "endpoint",
+      "tourism_total_start",
+      "tourism_total_end",
+      "female_start",
+      "female_end",
+      "female_share_start",
+      "female_share_end",
+      "general_female_share_start",
+      "general_female_share_end",
+      "composition_gap_start_pp",
+      "composition_gap_end_pp",
+      "delta_female",
+      "delta_tourism_total",
+      "scale_component",
+      "composition_component",
+      "decomposition_residual",
+      "female_share_change_pp",
+      "general_female_share_change_pp",
+      "composition_gap_change_pp",
+      "total_change_pct",
+      "female_change_pct",
+      "province_count",
+      "province_share_rise_n",
+      "province_gap_rise_n",
+      "median_share_change_pp",
+      "iqr_share_change_pp",
+      "median_gap_change_pp",
+      "iqr_gap_change_pp",
+      "sum_province_scale_components",
+      "sum_province_composition_components"
+    ],
+    "sha256": "a91316f94505dfe38b4dfdfa4880feb8be0aeb12caecfc790cfec1712b87ef21",
+    "bytes": 1337
+  },
+  {
+    "file": "data/analysis/female-headcount-decomposition.csv",
+    "rows": 66,
+    "columns": [
+      "geography",
+      "cohort",
+      "baseline",
+      "endpoint",
+      "tourism_total_start",
+      "tourism_total_end",
+      "female_start",
+      "female_end",
+      "female_share_start",
+      "female_share_end",
+      "general_female_share_start",
+      "general_female_share_end",
+      "composition_gap_start_pp",
+      "composition_gap_end_pp",
+      "delta_female",
+      "delta_tourism_total",
+      "scale_component",
+      "composition_component",
+      "decomposition_residual",
+      "female_share_change_pp",
+      "general_female_share_change_pp",
+      "composition_gap_change_pp",
+      "total_change_pct",
+      "female_change_pct"
+    ],
+    "sha256": "6776b50212a77f8cbd60330e8d69960f453b3e2646c97b8d0b9a5c982a11b010",
+    "bytes": 16954
+  },
+  {
+    "file": "data/analysis/geographic-share-components.csv",
+    "rows": 792,
+    "columns": [
+      "cohort",
+      "measure",
+      "baseline",
+      "endpoint",
+      "geography",
+      "within_province_share_component_pp",
+      "geography_weight_component_pp"
+    ],
+    "sha256": "deae719d20a61c5cad9617a20e0f627b14a184199cd658358763505df2e3ddc1",
+    "bytes": 55171
+  },
+  {
+    "file": "data/analysis/geographic-share-decomposition.csv",
+    "rows": 24,
+    "columns": [
+      "cohort",
+      "measure",
+      "baseline",
+      "endpoint",
+      "share_change_pp",
+      "within_province_share_component_pp",
+      "geography_weight_component_pp",
+      "residual_pp"
+    ],
+    "sha256": "81914e0887020db25146fb7b4b4f146dfaf1e15a4521864cb89db498c9c404a0",
+    "bytes": 2150
+  },
+  {
+    "file": "data/analysis/national-subsector-composition.csv",
+    "rows": 96,
+    "columns": [
+      "subsector",
+      "year",
+      "tourism_total",
+      "tourism_total_national",
+      "workforce_share"
+    ],
+    "sha256": "14facff978b5814d852b9e853a0f6025c55140d6d1f1e9e3b24ceb2b7bce775e",
+    "bytes": 7130
+  },
+  {
+    "file": "data/analysis/provincial-recovery-cohorts.csv",
+    "rows": 66,
+    "columns": [
+      "geography",
+      "cohort",
+      "total_2019",
+      "total_2020",
+      "total_2025",
+      "shock_2020_vs_2019_pct",
+      "endpoint_2025_vs_2019_pct",
+      "change_2025_vs_2020_pct",
+      "first_post2019_year_at_or_above_2019"
+    ],
+    "sha256": "7ca0dc1742daa802b67b212f0b6b79c97ef426c6c89598fc56562f5347ed421b",
+    "bytes": 5742
+  },
+  {
+    "file": "data/analysis/recovery-heterogeneity.csv",
+    "rows": 2,
+    "columns": [
+      "cohort",
+      "provinces",
+      "below_2019_in_2020",
+      "at_or_above_2019_in_2025",
+      "median_2020_vs2019_pct",
+      "median_2025_vs2019_pct",
+      "iqr_2025_vs2019_pct"
+    ],
+    "sha256": "45bbc86179d2a9c3d6e3b8535bdff3bb046c2555e0a0cf82716afd2baa5ba443",
+    "bytes": 237
+  },
+  {
+    "file": "data/analysis/subsector-endpoint-comparison.csv",
+    "rows": 12,
+    "columns": [
+      "subsector",
+      "count_2019",
+      "count_2020",
+      "count_2025",
+      "share_2019",
+      "share_2025",
+      "change_2025_vs2019",
+      "change_share_pp"
+    ],
+    "sha256": "50809dfac77e52cd8d30bbd84467f6064e6254b0ec5a89be24943a5850fc4a70",
+    "bytes": 1394
+  },
+  {
+    "file": "data/analysis/total-employment-2018-2025.csv",
+    "rows": 272,
+    "columns": [
+      "year",
+      "geography",
+      "tourism_total"
+    ],
+    "sha256": "6ca66d9a768297c92396efc9382a2cf479319274f510e27c7e77188548bcba83",
+    "bytes": 6820
+  },
+  {
+    "file": "data/panel.csv",
+    "rows": 204,
+    "columns": [
+      "year",
+      "geography",
+      "general_all",
+      "general_female",
+      "general_male",
+      "tourism_female",
+      "tourism_male",
+      "tourism_all",
+      "tourism_female_share",
+      "general_female_share",
+      "female_composition_gap_pp",
+      "tourism_employment_share",
+      "female_share_of_all_female_employment",
+      "male_share_of_all_male_employment",
+      "sex_specific_tourism_share_gap_pp"
+    ],
+    "sha256": "2c7a45b459cc7c0dac1d4016d6e5c537419784faccb3552564af0210dba146cc",
+    "bytes": 31177
+  },
+  {
+    "file": "data/annual.csv",
+    "rows": 8,
+    "columns": [
+      "year",
+      "tourism_total",
+      "cohort",
+      "index_2019_100",
+      "change_from_2019_pct",
+      "change_from_previous_year_pct"
+    ],
+    "sha256": "b97da7c999781c01612653d32a625e7ed2c9acb307aab8d3223b327b1a8600cd",
+    "bytes": 542
+  },
+  {
+    "file": "data/cohort.csv",
+    "rows": 6,
+    "columns": [
+      "year",
+      "general_all",
+      "general_male",
+      "general_female",
+      "tourism_all",
+      "tourism_male",
+      "tourism_female",
+      "tourism_female_share",
+      "general_female_share",
+      "female_composition_gap_pp",
+      "tourism_employment_share",
+      "female_share_of_all_female_employment",
+      "male_share_of_all_male_employment",
+      "sex_specific_tourism_share_gap_pp",
+      "geography"
+    ],
+    "sha256": "ee9f22aec84f21b364127658c1043515316352d91d70d241224caaec7876557c",
+    "bytes": 1242
+  },
+  {
+    "file": "data/recovery.csv",
+    "rows": 34,
+    "columns": [
+      "geography",
+      "cohort",
+      "total_2019",
+      "total_2020",
+      "total_2025",
+      "shock_2020_vs_2019_pct",
+      "endpoint_2025_vs_2019_pct",
+      "change_2025_vs_2020_pct",
+      "first_post2019_year_at_or_above_2019"
+    ],
+    "sha256": "5db94a9448bc381664a44744510d1fdb2611f988d77e01bf8cd41d30e88459e0",
+    "bytes": 3065
+  }
+]

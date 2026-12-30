@@ -1,0 +1,25 @@
+{
+  "source_file_sha256": "54b97fb065476c61fd3b15c0d8e9b6f869bad50c366dc755eb24c4c4ae21080b",
+  "output_sha256": "e657cb546acd063e0cac1cbcb2d9762d32cd25632515c796c9577ed9513925be",
+  "source_count": 38,
+  "output_count": 34,
+  "valid_count": 34,
+  "stable32": 32,
+  "parent_merges": {
+    "Papua Barat": [
+      "91",
+      "92"
+    ],
+    "Papua": [
+      "94",
+      "95",
+      "96",
+      "97"
+    ]
+  },
+  "wgs84_union_symmetric_difference_square_degrees": 6.641762817035423e-13,
+  "crs": "EPSG:4326",
+  "metric_fields": false,
+  "BIG_geometry": false,
+  "ODbL": "https://opendatacommons.org/licenses/odbl/1-0/"
+}

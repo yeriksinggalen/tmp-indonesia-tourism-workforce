@@ -1,0 +1,39 @@
+current_bps_code,legacy_display_code,geography,stable32
+11,11,Aceh,True
+12,12,Sumatera Utara,True
+13,13,Sumatera Barat,True
+14,14,Riau,True
+15,15,Jambi,True
+16,16,Sumatera Selatan,True
+17,17,Bengkulu,True
+18,18,Lampung,True
+19,19,Kep. Bangka Belitung,True
+21,21,Kep. Riau,True
+31,31,DKI Jakarta,True
+32,32,Jawa Barat,True
+33,33,Jawa Tengah,True
+34,34,DI Yogyakarta,True
+35,35,Jawa Timur,True
+36,36,Banten,True
+51,51,Bali,True
+52,52,Nusa Tenggara Barat,True
+53,53,Nusa Tenggara Timur,True
+61,61,Kalimantan Barat,True
+62,62,Kalimantan Tengah,True
+63,63,Kalimantan Selatan,True
+64,64,Kalimantan Timur,True
+65,65,Kalimantan Utara,True
+71,71,Sulawesi Utara,True
+72,72,Sulawesi Tengah,True
+73,73,Sulawesi Selatan,True
+74,74,Sulawesi Tenggara,True
+75,75,Gorontalo,True
+76,76,Sulawesi Barat,True
+81,81,Maluku,True
+82,82,Maluku Utara,True
+91,91,Papua Barat,False
+92,91,Papua Barat,False
+94,94,Papua,False
+95,94,Papua,False
+96,94,Papua,False
+97,94,Papua,False
